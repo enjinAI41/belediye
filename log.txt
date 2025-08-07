@@ -1,0 +1,6 @@
+[07.08.2025 13:58:57] Yeni cihaz eklendi: sdadssda (ID: 1)
+[07.08.2025 13:59:03] Veri yedeği oluşturuldu
+[07.08.2025 14:00:13] Kayıt güncellendi: ID 1
+[07.08.2025 14:00:37] Veri yedeği oluşturuldu
+[07.08.2025 14:23:02] Yeni cihaz eklendi: scdafdsfds (ID: 2)
+[07.08.2025 14:23:07] Veri yedeği oluşturuldu: yedek_20250807_142307.csv
